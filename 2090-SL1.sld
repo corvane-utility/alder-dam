@@ -198,8 +198,8 @@
       <layoutConstraint xsi:type="notation:TransformedLocation" x="930.0" y="500.0" />
     </node>
     <node id="_g2ytoAEAsfQ" hint="bus" element="_EcG9IfEEyaU">
-      <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint y="-22.0" />
+      <node xsi:type="notation:Annotation" hint="annotation_compartment" alignment="RIGHT">
+        <layoutConstraint x="164.0" y="-19.499939" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedBounds" x="900.0" y="620.0" width="520.0" height="20.0" />
@@ -359,8 +359,8 @@
       <layoutConstraint xsi:type="notation:TransformedBounds" x="2140.0" y="540.0" width="120.0" height="20.0" />
     </node>
     <node id="_kSJfFJvKPjk" hint="external.feed" element="_gDfv20xUngE">
-      <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint x="63.0" y="20.0" />
+      <node xsi:type="notation:Annotation" hint="annotation_compartment" alignment="CENTER">
+        <layoutConstraint x="30.5" y="71.5" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedLocation" x="2170.0" y="650.0" rotation="180.0" />
