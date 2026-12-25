@@ -2,8 +2,8 @@
 <xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:notation="http://ravornyo.com/gef/notation/1.0" xmlns:pmf="http://circuitworkbench.com/amf/pmf/1.0">
   <notation:Diagram hint="egridflow.sld" element="_T5p3920VwWg" name="2090-SL2 Alder Dam Powerhouse One-Line">
     <node id="_XY_D30wuLB4" hint="bus" element="_r5bVCQL0I3w">
-      <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint y="-22.0" />
+      <node xsi:type="notation:Annotation" hint="annotation_compartment" alignment="RIGHT">
+        <layoutConstraint x="208.0" y="-21.0" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedBounds" x="100.0" y="560.0" width="1460.0" height="20.0" />
@@ -94,7 +94,7 @@
     </node>
     <node id="_dCk6vwPWFis" hint="load" element="_qQah1VModgI">
       <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint x="63.0" y="20.0" />
+        <layoutConstraint x="-50.49997" y="59.0" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedLocation" x="420.0" y="1400.0" />
@@ -170,8 +170,8 @@
       <layoutConstraint xsi:type="notation:TransformedLocation" x="780.0" y="1200.0" />
     </node>
     <node id="_SjIDVR00rvs" hint="load" element="_Y4hGrbzvuI4">
-      <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint x="63.0" y="20.0" />
+      <node xsi:type="notation:Annotation" hint="annotation_compartment" alignment="CENTER">
+        <layoutConstraint x="40.5" y="60.0" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedLocation" x="800.0" y="1400.0" />
@@ -247,8 +247,8 @@
       <layoutConstraint xsi:type="notation:TransformedLocation" x="1160.0" y="1200.0" />
     </node>
     <node id="_3I0H1o5hNj4" hint="load" element="_V8DWdiBsumg">
-      <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint x="63.0" y="20.0" />
+      <node xsi:type="notation:Annotation" hint="annotation_compartment" alignment="CENTER">
+        <layoutConstraint x="40.5" y="60.500122" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedLocation" x="1180.0" y="1400.0" />
@@ -324,8 +324,8 @@
       <layoutConstraint xsi:type="notation:TransformedLocation" x="1540.0" y="1200.0" />
     </node>
     <node id="_gZN0zH8Qr5w" hint="load" element="_4W4l0pqIlCo">
-      <node xsi:type="notation:Annotation" hint="annotation_compartment">
-        <layoutConstraint x="63.0" y="20.0" />
+      <node xsi:type="notation:Annotation" hint="annotation_compartment" alignment="CENTER">
+        <layoutConstraint x="25.000122" y="60.0" />
         <properties>name</properties>
       </node>
       <layoutConstraint xsi:type="notation:TransformedLocation" x="1560.0" y="1400.0" />
